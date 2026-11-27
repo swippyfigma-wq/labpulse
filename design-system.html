@@ -1,0 +1,444 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Дизайн-система · LabPulse</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234F7BFF'/%3E%3Cpath d='M6 17h4l2.5-6 3.5 11 2.5-6h7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/css/theme.css" />
+<link rel="stylesheet" href="assets/css/components.css" />
+<link rel="stylesheet" href="assets/css/charts.css" />
+<link rel="stylesheet" href="assets/css/pages.css" />
+<link rel="stylesheet" href="assets/css/auth.css" />
+<link rel="stylesheet" href="assets/css/design.css" />
+</head>
+<body>
+<div class="ds-wrap">
+
+  <header class="ds-top">
+    <a class="ds-brand" href="index.html">
+      <span class="brand-mark"><span data-ico="pulse"></span></span>
+      <span class="brand-text">
+        <span class="brand-name">LabPulse</span>
+        <span class="brand-sub">Design system</span>
+      </span>
+    </a>
+    <nav class="ds-nav">
+      <a href="#palette">Палитра</a>
+      <a href="#type">Типографика</a>
+      <a href="#components">Компоненты</a>
+      <a href="#charts">Графики</a>
+      <a href="#icons">Иконки</a>
+      <a href="#screens">Экраны</a>
+    </nav>
+    <a class="btn primary sm" href="index.html"><span data-ico="external"></span> Открыть панель</a>
+  </header>
+
+  <!-- ============================================================ COVER -->
+  <section class="ds-cover">
+    <div>
+      <span class="chip info"><span class="dot"></span>Design system · v1.4.2</span>
+      <h1>Панель, в которой<br /><em>всё видно</em></h1>
+      <p>Тёмная дизайн-система для мониторинга компьютерного парка лаборатории: плотные таблицы, спокойные статусы и графики, которые не спорят с данными.</p>
+      <div class="ds-meta">
+        <div><b>12</b><span>Экранов</span></div>
+        <div><b>26</b><span>Компонентов</span></div>
+        <div><b>18</b><span>Цветов</span></div>
+        <div><b>3</b><span>Статуса</span></div>
+      </div>
+      <div class="ds-actions">
+        <a class="btn primary lg" href="index.html"><span data-ico="monitor"></span> Открыть панель</a>
+        <a class="btn ghost lg" href="#screens"><span data-ico="grid"></span> Все экраны</a>
+      </div>
+    </div>
+    <div class="ds-mosaic">
+      <div class="m1"><img src="preview/dashboard.png" alt="Дашборд LabPulse" /></div>
+      <div><img src="preview/equipment-cards.png" alt="Оборудование: плитки" /></div>
+      <div><img src="preview/device.png" alt="Карточка компьютера" /></div>
+    </div>
+  </section>
+
+  <!-- ========================================================== PALETTE -->
+  <section class="ds-section" id="palette">
+    <h2><span class="n">01</span> Палитра</h2>
+    <p class="ds-sub">Нейтральная холодная база, один акцент для действия и три статуса, которые невозможно перепутать. Свечение фона и микробордеры дают глубину без «стеклянности».</p>
+
+    <div class="ds-panel">
+      <div class="ds-panel-hd">Поверхности <span class="pill">6</span></div>
+      <div class="sw-grid">
+        <div class="sw"><div class="sw-color" style="background:#07080A"></div><div class="sw-info"><div class="sw-name">Фон</div><div class="sw-hex">#07080A</div></div></div>
+        <div class="sw"><div class="sw-color" style="background:#0A0C10"></div><div class="sw-info"><div class="sw-name">Сайдбар</div><div class="sw-hex">#0A0C10</div></div></div>
+        <div class="sw"><div class="sw-color" style="background:#0F1216"></div><div class="sw-info"><div class="sw-name">Панель</div><div class="sw-hex">#0F1216</div></div></div>
+        <div class="sw"><div class="sw-color" style="background:#12161B"></div><div class="sw-info"><div class="sw-name">Панель 2</div><div class="sw-hex">#12161B</div></div></div>
+        <div class="sw"><div class="sw-color" style="background:#171C23"></div><div class="sw-info"><div class="sw-name">Hover</div><div class="sw-hex">#171C23</div></div></div>
+        <div class="sw"><div class="sw-color" style="background:#1D232B"></div><div class="sw-info"><div class="sw-name">Активное</div><div class="sw-hex">#1D232B</div></div></div>
+      </div>
+    </div>
+
+    <div class="ds-grid2" style="margin-top:14px">
+      <div class="ds-panel" style="margin-top:0">
+        <div class="ds-panel-hd">Текст <span class="pill">4</span></div>
+        <div class="sw-grid" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="sw"><div class="sw-color" style="background:#EBEFF5"></div><div class="sw-info"><div class="sw-name">Основной</div><div class="sw-hex">#EBEFF5</div></div></div>
+          <div class="sw"><div class="sw-color" style="background:#9AA4B3"></div><div class="sw-info"><div class="sw-name">Вторичный</div><div class="sw-hex">#9AA4B3</div></div></div>
+          <div class="sw"><div class="sw-color" style="background:#6B7482"></div><div class="sw-info"><div class="sw-name">Приглушённый</div><div class="sw-hex">#6B7482</div></div></div>
+          <div class="sw"><div class="sw-color" style="background:#4E5663"></div><div class="sw-info"><div class="sw-name">Подписи</div><div class="sw-hex">#4E5663</div></div></div>
+        </div>
+      </div>
+      <div class="ds-panel" style="margin-top:0">
+        <div class="ds-panel-hd">Статусы и акценты <span class="pill">6</span></div>
+        <div class="sw-grid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+          <div class="sw"><div class="sw-color" style="background:#3BD68B"></div><div class="sw-info"><div class="sw-name">Online</div><div class="sw-hex">#3BD68B</div></div></div>
+          <div class="sw"><div class="sw-color" style="background:#F5B544"></div><div class="sw-info"><div class="sw-name">Warning</div><div class="sw-hex">#F5B544</div></div></div>
+          <div class="sw"><div class="sw-color" style="background:#FF5F6D"></div><div class="sw-info"><div class="sw-name">Offline</div><div class="sw-hex">#FF5F6D</div></div></div>
+          <div class="sw"><div class="sw-color" style="background:#5B8CFF"></div><div class="sw-info"><div class="sw-name">Акцент</div><div class="sw-hex">#5B8CFF</div></div></div>
+          <div class="sw"><div class="sw-color" style="background:#A78BFA"></div><div class="sw-info"><div class="sw-name">Второй ряд</div><div class="sw-hex">#A78BFA</div></div></div>
+          <div class="sw"><div class="sw-color" style="background:#2ED3E8"></div><div class="sw-info"><div class="sw-name">Данные</div><div class="sw-hex">#2ED3E8</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================= TYPOGRAPHY -->
+  <section class="ds-section" id="type">
+    <h2><span class="n">02</span> Типографика</h2>
+    <p class="ds-sub">Одна гарнитура (Inter / Segoe UI) и моноширинный для чисел и адресов. Плотные отрицательные трекинги на крупных размерах, табличные цифры везде, где есть метрики. На скриншотах ниже отрисован Segoe UI (Windows) — в макете берите Inter, он первый в стеке.</p>
+
+    <div class="ds-panel">
+      <div class="ds-panel-hd">Шкала <span class="pill">Inter · Segoe UI</span></div>
+      <div class="type-list">
+        <div class="type-row"><span class="type-label">Display</span><span class="type-sample t-display">24 устройства онлайн</span><span class="type-spec">44 · 640 · −2.0 px</span></div>
+        <div class="type-row"><span class="type-label">Heading 1</span><span class="type-sample t-h1">Обзор лаборатории</span><span class="type-spec">24 · 640 · −0.77 px</span></div>
+        <div class="type-row"><span class="type-label">Heading 2</span><span class="type-sample t-h2">Общая нагрузка</span><span class="type-spec">15 · 600 · −0.27 px</span></div>
+        <div class="type-row"><span class="type-label">Body</span><span class="type-sample t-body">Средние показатели по активному парку за последние 24 часа.</span><span class="type-spec">14 · 400 · −0.11 px</span></div>
+        <div class="type-row"><span class="type-label">Small</span><span class="type-sample t-small">Опрос агента каждые 5 секунд · данные актуальны</span><span class="type-spec">12.5 · 400 · 0</span></div>
+        <div class="type-row"><span class="type-label">Micro</span><span class="type-sample t-micro">Средняя нагрузка CPU</span><span class="type-spec">10.5 · 600 · +1.05 px</span></div>
+        <div class="type-row"><span class="type-label">Mono</span><span class="type-sample t-mono">PC-LAB-04 · 10.10.1.14 · 93%</span><span class="type-spec">13 · 400 · tabular</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= COMPONENTS -->
+  <section class="ds-section" id="components">
+    <h2><span class="n">03</span> Компоненты</h2>
+    <p class="ds-sub">Кнопки, статусы, поля и служебные элементы. Все размеры кратны 4, радиусы 6–16 px, границы — полупрозрачный белый, чтобы панели не слипались.</p>
+
+    <div class="ds-grid2">
+      <div class="ds-demo">
+        <div class="lbl">Кнопки</div>
+        <div class="demo-row">
+          <button class="btn primary" type="button"><span data-ico="refresh"></span> Обновить</button>
+          <button class="btn" type="button"><span data-ico="download"></span> Экспорт</button>
+          <button class="btn ghost" type="button">Отмена</button>
+        </div>
+        <div class="demo-row">
+          <button class="btn primary sm" type="button">Малая</button>
+          <button class="btn danger sm" type="button"><span data-ico="power"></span> Перезагрузка</button>
+          <button class="btn sm" type="button" disabled>Недоступно</button>
+          <button class="icon-btn" type="button"><span data-ico="bell"></span></button>
+        </div>
+      </div>
+
+      <div class="ds-demo">
+        <div class="lbl">Статусы устройств</div>
+        <div class="demo-row">
+          <span class="chip ok"><span class="dot"></span>Online</span>
+          <span class="chip warn"><span class="dot"></span>Warning</span>
+          <span class="chip bad"><span class="dot"></span>Offline</span>
+          <span class="chip info"><span class="dot"></span>Инфо</span>
+        </div>
+        <div class="demo-row">
+          <span class="chip violet">Модератор</span>
+          <span class="chip plain">Наблюдатель</span>
+          <span class="chip warn">93%</span>
+          <span class="delta up"><span data-ico="arrowUp"></span>+2</span>
+          <span class="delta down"><span data-ico="arrowDown"></span>-1</span>
+        </div>
+      </div>
+
+      <div class="ds-demo">
+        <div class="lbl">Поля ввода</div>
+        <div class="field">
+          <label class="field-label">Поиск по парку</label>
+          <div class="search-inp"><span data-ico="search"></span><input type="text" placeholder="Имя, IP или пользователь" /></div>
+        </div>
+        <div class="field">
+          <label class="field-label">Аудитория</label>
+          <select class="select"><option>Все аудитории</option></select>
+        </div>
+      </div>
+
+      <div class="ds-demo">
+        <div class="lbl">Контролы</div>
+        <div class="demo-row" style="justify-content:space-between">
+          <span style="font-size:12.5px;color:var(--txt-2)">Toast-уведомления</span>
+          <span class="switch on"></span>
+        </div>
+        <div class="demo-row" style="justify-content:space-between">
+          <span style="font-size:12.5px;color:var(--txt-2)">Telegram-бот</span>
+          <span class="switch"></span>
+        </div>
+        <input class="range" type="range" min="0" max="100" value="72" style="--p:72%" />
+        <label class="checkbox"><input type="checkbox" checked /><span class="box"><span data-ico="check"></span></span>Запомнить меня</label>
+      </div>
+
+      <div class="ds-demo">
+        <div class="lbl">Прогресс и нагрузка</div>
+        <div class="demo-col">
+          <span style="font-size:10px;color:var(--txt-4);letter-spacing:.06em;text-transform:uppercase">Полоса прогресса</span>
+          <div class="progress ok"><span style="width:32%"></span></div>
+          <div class="progress warn"><span style="width:68%"></span></div>
+          <div class="progress bad"><span style="width:93%"></span></div>
+        </div>
+        <div class="divider"></div>
+        <div class="demo-col">
+          <span style="font-size:10px;color:var(--txt-4);letter-spacing:.06em;text-transform:uppercase">В ячейке таблицы</span>
+          <span class="cell-bar"><span class="track"><span class="fill ok" style="width:41%"></span></span><span class="val">41%</span></span>
+          <span class="cell-bar"><span class="track"><span class="fill warn" style="width:78%"></span></span><span class="val">78%</span></span>
+          <span class="cell-bar"><span class="track"><span class="fill bad" style="width:94%"></span></span><span class="val">94%</span></span>
+        </div>
+      </div>
+
+      <div class="ds-demo">
+        <div class="lbl">Карточка показателя</div>
+        <div class="kpi" style="--kpi-tone:#3BD68B">
+          <div class="kpi-top">
+            <span class="kpi-label">В сети</span>
+            <span class="kpi-ico green"><span data-ico="wifi"></span></span>
+          </div>
+          <div class="kpi-val">22<small>из 24</small></div>
+          <div class="kpi-foot">
+            <span class="delta up"><span data-ico="arrowUp"></span>+3</span>
+            <span class="kpi-note">92% парка</span>
+          </div>
+          <div class="kpi-spark chart" id="dsKpiSpark"></div>
+        </div>
+      </div>
+
+      <div class="ds-demo">
+        <div class="lbl">Табы и фильтры</div>
+        <div class="tabs">
+          <button type="button" class="on"><span data-ico="grid"></span>Основное</button>
+          <button type="button"><span data-ico="users"></span>Пользователи</button>
+          <button type="button"><span data-ico="shield"></span>Роли</button>
+        </div>
+        <div class="chips-row">
+          <button class="fchip on" type="button">Все<span class="n">24</span></button>
+          <button class="fchip" type="button"><span class="dot ok"></span>В сети<span class="n">18</span></button>
+          <button class="fchip" type="button"><span class="dot warn"></span>Warning<span class="n">4</span></button>
+          <button class="fchip" type="button"><span class="dot bad"></span>Offline<span class="n">2</span></button>
+        </div>
+      </div>
+
+      <div class="ds-demo">
+        <div class="lbl">Таблица</div>
+        <div style="border:1px solid var(--line);border-radius:10px;overflow:hidden">
+          <table class="tbl compact">
+            <tbody>
+              <tr>
+                <td style="width:120px"><span class="t-strong mono" style="font-size:12px">PC-LAB-04</span></td>
+                <td class="t-muted" style="font-size:11.5px">Каб. 101</td>
+                <td style="width:120px"><span class="cell-bar"><span class="track"><span class="fill bad" style="width:93%"></span></span><span class="val">93%</span></span></td>
+                <td style="width:96px"><span class="chip warn"><span class="dot"></span>Warning</span></td>
+              </tr>
+              <tr>
+                <td><span class="t-strong mono" style="font-size:12px">PC-LAB-07</span></td>
+                <td class="t-muted" style="font-size:11.5px">Каб. 102</td>
+                <td><span class="cell-bar"><span class="track"><span class="fill ok" style="width:22%"></span></span><span class="val">22%</span></span></td>
+                <td><span class="chip ok"><span class="dot"></span>Online</span></td>
+              </tr>
+              <tr>
+                <td><span class="t-strong mono" style="font-size:12px">PC-LAB-08</span></td>
+                <td class="t-muted" style="font-size:11.5px">Каб. 102</td>
+                <td><span class="cell-bar"><span class="track"><span class="fill" style="width:0"></span></span><span class="val">—</span></span></td>
+                <td><span class="chip bad"><span class="dot"></span>Offline</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="ds-grid2">
+      <div class="ds-demo">
+        <div class="lbl">Toast</div>
+        <div class="toast warn" style="animation:none;--dur:8s">
+          <span class="ti"><span data-ico="alert"></span></span>
+          <div class="tc">
+            <div class="tt">PC-LAB-22 требует внимания</div>
+            <div class="td">Превышен порог: загрузка CPU <b>88%</b>. Устройство на связи.</div>
+          </div>
+          <button class="tx" type="button"><span data-ico="x"></span></button>
+        </div>
+      </div>
+      <div class="ds-demo">
+        <div class="lbl">Плашка</div>
+        <div class="report-hero" style="margin:0;padding:16px">
+          <span class="rh-ico"><span data-ico="file"></span></span>
+          <div class="rh-main">
+            <div class="rh-title">Отчёт по оборудованию</div>
+            <div class="rh-sub">24 устройства · без дубликатов</div>
+          </div>
+          <div class="rh-actions"><button class="btn primary sm" type="button">Скачать</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= CHARTS -->
+  <section class="ds-section" id="charts">
+    <h2><span class="n">04</span> Графики</h2>
+    <p class="ds-sub">Свой SVG-движок: сглаженные кривые, заливка с градиентом, тонкая сетка. Никаких сторонних библиотек — графики остаются чёткими и в офлайне.</p>
+
+    <div class="charts-grid">
+      <div class="ds-panel span2" style="margin-top:0">
+        <div class="ds-panel-hd">Area · динамика нагрузки <span class="pill">CPU + RAM</span></div>
+        <div class="chart" id="dsArea"></div>
+      </div>
+      <div class="ds-panel" style="margin-top:0">
+        <div class="ds-panel-hd">Donut · распределение статусов <span class="pill">24</span></div>
+        <div style="display:flex;justify-content:center;padding:6px 0 10px">
+          <div style="position:relative;width:168px;height:168px">
+            <div class="chart" id="dsDonut" style="position:absolute;inset:0"></div>
+            <div class="donut-center"><span class="dc-v">24</span><span class="dc-l">устройства</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="ds-panel" style="margin-top:0">
+        <div class="ds-panel-hd">Gauge · текущее значение <span class="pill">CPU</span></div>
+        <div style="display:flex;justify-content:center;padding:8px 0 10px">
+          <div style="position:relative;display:inline-flex">
+            <div class="chart" id="dsGauge"></div>
+            <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none">
+              <b style="font-size:24px;font-weight:620;letter-spacing:-.04em;line-height:1.05;color:#F4F7FC">72</b>
+              <span style="font-size:10px;color:var(--txt-3);margin-top:2px;line-height:1">%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ds-panel span2" style="margin-top:0">
+        <div class="ds-panel-hd">Bars · топ по нагрузке <span class="pill">CPU</span></div>
+        <div id="dsBars"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================== ICONS -->
+  <section class="ds-section" id="icons">
+    <h2><span class="n">05</span> Иконки</h2>
+    <p class="ds-sub">Штриховые, 24×24, толщина 1.8. Наследуют цвет текста, поэтому одинаково работают и в навигации, и в статусах, и в кнопках.</p>
+    <div class="ds-panel">
+      <div class="icon-grid" id="dsIcons"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ SCREENS -->
+  <section class="ds-section" id="screens">
+    <h2><span class="n">06</span> Экраны</h2>
+    <p class="ds-sub">Двенадцать экранов панели и два состояния-шторки. Все кликабельны — открывают живой прототип.</p>
+    <div class="screens">
+      <a class="screen" href="login.html"><img src="preview/login.png" alt="Вход" loading="lazy" /><figcaption><span class="num">01</span> Вход в систему <span class="tag">login</span></figcaption></a>
+      <a class="screen" href="register.html"><img src="preview/register.png" alt="Регистрация" loading="lazy" /><figcaption><span class="num">02</span> Регистрация <span class="tag">register</span></figcaption></a>
+      <a class="screen" href="index.html#/overview"><img src="preview/dashboard.png" alt="Обзор" loading="lazy" /><figcaption><span class="num">03</span> Обзор лаборатории <span class="tag">dashboard</span></figcaption></a>
+      <a class="screen" href="index.html#/devices"><img src="preview/equipment-cards.png" alt="Оборудование, плитки" loading="lazy" /><figcaption><span class="num">04</span> Оборудование · плитки <span class="tag">grid</span></figcaption></a>
+      <a class="screen" href="index.html#/devices"><img src="preview/equipment-table.png" alt="Оборудование, таблица" loading="lazy" /><figcaption><span class="num">05</span> Оборудование · таблица <span class="tag">table</span></figcaption></a>
+      <a class="screen" href="index.html#/devices/PC-LAB-04"><img src="preview/device.png" alt="Карточка ПК" loading="lazy" /><figcaption><span class="num">06</span> Карточка компьютера <span class="tag">device</span></figcaption></a>
+      <a class="screen" href="index.html#/events"><img src="preview/events.png" alt="События" loading="lazy" /><figcaption><span class="num">07</span> Журнал событий <span class="tag">events</span></figcaption></a>
+      <a class="screen" href="index.html#/reports"><img src="preview/reports.png" alt="Отчёты" loading="lazy" /><figcaption><span class="num">08</span> Отчёты и экспорт <span class="tag">reports</span></figcaption></a>
+      <a class="screen" href="index.html#/settings"><img src="preview/settings.png" alt="Настройки" loading="lazy" /><figcaption><span class="num">09</span> Настройки и пороги <span class="tag">settings</span></figcaption></a>
+      <a class="screen" href="index.html#/settings/users"><img src="preview/users.png" alt="Пользователи" loading="lazy" /><figcaption><span class="num">10</span> Пользователи <span class="tag">users</span></figcaption></a>
+      <a class="screen" href="index.html#/settings/roles"><img src="preview/roles.png" alt="Роли и права" loading="lazy" /><figcaption><span class="num">11</span> Роли и права <span class="tag">roles</span></figcaption></a>
+      <a class="screen" href="index.html#/settings/audit"><img src="preview/audit.png" alt="Аудит" loading="lazy" /><figcaption><span class="num">12</span> Аудит действий <span class="tag">audit</span></figcaption></a>
+      <a class="screen" href="index.html#/devices"><img src="preview/drawer-quickview.png" alt="Быстрый просмотр" loading="lazy" /><figcaption><span class="num">13</span> Шторка быстрого просмотра <span class="tag">drawer</span></figcaption></a>
+      <a class="screen" href="index.html#/events"><img src="preview/drawer-event.png" alt="Детали события" loading="lazy" /><figcaption><span class="num">14</span> Детали события <span class="tag">drawer</span></figcaption></a>
+    </div>
+  </section>
+
+  <footer class="ds-foot">
+    <span>LabPulse · Design system 1.4.2</span>
+    <span>2026 · Лаборатория ВТ, корпус B</span>
+    <span class="spacer"></span>
+    <a class="link" href="figma-spec.md">Спека для Figma</a>
+    <a class="link" href="design-tokens.json">Токены</a>
+    <a class="link" href="README.md">README</a>
+    <a class="link" href="index.html">Панель <span data-ico="arrowUpRight"></span></a>
+  </footer>
+</div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/charts.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  document.querySelectorAll("[data-ico]").forEach(function (n) {
+    n.innerHTML = LP.icon(n.dataset.ico);
+  });
+
+  // icon gallery
+  var names = ["overview", "monitor", "activity", "file", "settings", "users", "shield", "shieldCheck",
+    "list", "cpu", "ram", "disk", "wifi", "wifiOff", "bell", "search", "clock", "zap",
+    "thermometer", "download", "upload", "refresh", "arrowUpRight", "more", "grid", "table",
+    "filter", "checkCircle", "alert", "info", "lock", "key", "userPlus", "database", "server", "building"];
+  document.getElementById("dsIcons").innerHTML = names.map(function (n) {
+    return '<div class="icon-cell">' + LP.icon(n) + "<span>" + n + "</span></div>";
+  }).join("");
+
+  // KPI sparkline
+  LP.Charts.sparkline(document.getElementById("dsKpiSpark"), {
+    data: [62, 66, 61, 70, 68, 74, 71, 78, 75, 80, 76, 82, 79, 84, 81, 86, 83, 88, 84, 90],
+    color: "#3BD68B",
+    height: 44
+  });
+
+  // area chart
+  var cpu = [22, 26, 24, 31, 29, 35, 33, 30, 38, 42, 39, 44, 41, 47, 45, 52, 49, 45, 43, 48, 46, 42, 44, 41];
+  var ram = [38, 40, 39, 42, 41, 45, 43, 42, 47, 49, 47, 51, 49, 53, 52, 56, 54, 52, 50, 53, 51, 49, 50, 48];
+  var labels = cpu.map(function (_, i) {
+    var h = (i * 1);
+    return String(h).padStart(2, "0") + ":00";
+  });
+  LP.Charts.area(document.getElementById("dsArea"), {
+    labels: labels,
+    series: [
+      { name: "CPU", data: cpu, color: "#5B8CFF", areaOpacity: 0.3 },
+      { name: "RAM", data: ram, color: "#A78BFA", areaOpacity: 0.18 }
+    ],
+    height: 214,
+    yMax: 100,
+    yTicks: 4,
+    xStep: 4
+  });
+
+  LP.Charts.donut(document.getElementById("dsDonut"), {
+    size: 168,
+    stroke: 14,
+    data: [
+      { label: "В сети", value: 18, color: "#3BD68B" },
+      { label: "Warning", value: 4, color: "#F5B544" },
+      { label: "Offline", value: 2, color: "#FF5F6D" }
+    ]
+  });
+
+  LP.Charts.gauge(document.getElementById("dsGauge"), {
+    value: 72,
+    color: "#5B8CFF",
+    size: 150,
+    stroke: 10
+  });
+
+  LP.Charts.hbars(document.getElementById("dsBars"), {
+    max: 100,
+    items: [
+      { label: "PC-LAB-04", value: 93, color: "linear-gradient(90deg,#D69526,#F5B544)" },
+      { label: "PC-LAB-22", value: 88, color: "linear-gradient(90deg,#D69526,#F5B544)" },
+      { label: "SRV-LAB-01", value: 42, color: "linear-gradient(90deg,#3F6FE8,#7BA4FF)" },
+      { label: "PC-LAB-12", value: 33, color: "linear-gradient(90deg,#3F6FE8,#7BA4FF)" },
+      { label: "PC-LAB-07", value: 20, color: "linear-gradient(90deg,#3F6FE8,#7BA4FF)" }
+    ]
+  });
+})();
+</script>
+</body>
+</html>
+

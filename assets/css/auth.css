@@ -1,0 +1,220 @@
+/* ==========================================================================
+   LabPulse — auth screens & form states
+   ========================================================================== */
+
+/* icons that are only needed on some layouts */
+.nav-toggle {
+  display: none;
+  margin-right: -4px;
+}
+@media (max-width: 1100px) {
+  .nav-toggle {
+    display: grid;
+  }
+}
+
+.sb-caret {
+  width: 14px !important;
+  height: 14px !important;
+  stroke: var(--txt-4) !important;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+body.nav-collapsed .sb-caret {
+  display: none;
+}
+
+/* charts re-rendered by the live loop: no replay of the draw animation */
+.no-anim {
+  animation: none !important;
+}
+
+/* ------------------------------------------------------------------ fields */
+.field.invalid .input,
+.field.invalid .select {
+  border-color: rgba(255, 95, 109, 0.62);
+  background: rgba(255, 95, 109, 0.055);
+  box-shadow: 0 0 0 3px rgba(255, 95, 109, 0.09);
+}
+.err-msg {
+  display: none;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: #FF9199;
+  line-height: 1.4;
+}
+.err-msg.show {
+  display: flex;
+}
+.err-msg svg {
+  width: 12px;
+  height: 12px;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  fill: none;
+  flex: 0 0 auto;
+}
+
+.auth-error {
+  display: none;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: 9px;
+  background: rgba(255, 95, 109, 0.09);
+  border: 1px solid rgba(255, 95, 109, 0.28);
+  color: #FFA6AD;
+  font-size: 12.2px;
+  line-height: 1.45;
+}
+.auth-error.show {
+  display: flex;
+}
+.auth-error svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.pw-wrap {
+  position: relative;
+  display: flex;
+}
+.pw-wrap .input {
+  padding-right: 40px;
+}
+.pw-toggle {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  color: var(--txt-4);
+  transition: 0.15s var(--ease);
+}
+.pw-toggle:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--txt-2);
+}
+.pw-toggle svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  fill: none;
+}
+
+.pw-strength {
+  margin-top: 9px;
+}
+.pw-bars {
+  display: flex;
+  gap: 4px;
+}
+.pw-bars i {
+  height: 3px;
+  flex: 1;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.1);
+  transition: background 0.25s var(--ease);
+}
+.pw-bars i.on.bad {
+  background: #FF5F6D;
+}
+.pw-bars i.on.warn {
+  background: #F5B544;
+}
+.pw-bars i.on.ok {
+  background: #3BD68B;
+}
+.pw-lbl {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--txt-3);
+}
+.pw-lbl b {
+  font-weight: 600;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+@media (max-width: 520px) {
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.auth-switch {
+  margin-top: 22px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--txt-3);
+}
+.auth-switch a {
+  color: var(--accent-hi);
+  font-weight: 550;
+}
+.auth-switch a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.demo-hint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  border: 1px dashed var(--line-2);
+  background: rgba(255, 255, 255, 0.022);
+  font-size: 11.3px;
+  color: var(--txt-3);
+  font-family: var(--mono);
+}
+.demo-hint svg {
+  width: 13px;
+  height: 13px;
+  stroke: var(--txt-4);
+  stroke-width: 1.9;
+  fill: none;
+  flex: 0 0 auto;
+}
+.demo-hint b {
+  color: var(--txt-2);
+  font-weight: 500;
+}
+
+.auth-submit {
+  height: 42px;
+  font-size: 13.5px;
+  border-radius: 10px;
+  margin-top: 4px;
+}
+
+.auth-form .auth-top {
+  margin-bottom: 26px;
+}
+.auth-form .auth-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}

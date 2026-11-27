@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-25T15:36:35.351Z",
+    "source": "labpulse/assets/js/data.js",
+    "note": "Синтетические демо-данные прототипа. Даты — ISO 8601.",
+    "count": 14
+  },
+  "items": [
+    {
+      "id": 0,
+      "time": "14:22",
+      "actor": "Александр Носов",
+      "action": "auth.login",
+      "desc": "Вход в панель",
+      "ip": "10.10.0.14",
+      "tone": "info"
+    },
+    {
+      "id": 1,
+      "time": "14:18",
+      "actor": "Мария Соколова",
+      "action": "settings.update",
+      "desc": "Порог RAM: 85% → 80%",
+      "ip": "10.10.0.22",
+      "tone": "warn"
+    },
+    {
+      "id": 2,
+      "time": "13:54",
+      "actor": "Дмитрий Кузнецов",
+      "action": "event.ack",
+      "desc": "Событие EV-4816 подтверждено",
+      "ip": "10.10.0.31",
+      "tone": "ok"
+    },
+    {
+      "id": 3,
+      "time": "13:41",
+      "actor": "Александр Носов",
+      "action": "report.export",
+      "desc": "Экспорт отчёта · 24 устройства",
+      "ip": "10.10.0.14",
+      "tone": "ok"
+    },
+    {
+      "id": 4,
+      "time": "12:57",
+      "actor": "Мария Соколова",
+      "action": "device.command",
+      "desc": "Перезапуск агента PC-LAB-08",
+      "ip": "10.10.0.22",
+      "tone": "ok"
+    },
+    {
+      "id": 5,
+      "time": "12:30",
+      "actor": "Система",
+      "action": "device.offline",
+      "desc": "PC-LAB-08 потерял связь",
+      "ip": "10.10.1.22",
+      "tone": "bad"
+    },
+    {
+      "id": 6,
+      "time": "11:48",
+      "actor": "Александр Носов",
+      "action": "user.create",
+      "desc": "Приглашён пользователь О. Зайцева",
+      "ip": "10.10.0.14",
+      "tone": "ok"
+    },
+    {
+      "id": 7,
+      "time": "11:20",
+      "actor": "Дмитрий Кузнецов",
+      "action": "auth.login",
+      "desc": "Вход в панель",
+      "ip": "10.10.0.31",
+      "tone": "info"
+    },
+    {
+      "id": 8,
+      "time": "10:05",
+      "actor": "Мария Соколова",
+      "action": "role.update",
+      "desc": "Роль «Модератор»: +экспорт отчётов",
+      "ip": "10.10.0.22",
+      "tone": "warn"
+    },
+    {
+      "id": 9,
+      "time": "09:32",
+      "actor": "Александр Носов",
+      "action": "settings.update",
+      "desc": "Интервал Offline: 90 с → 60 с",
+      "ip": "10.10.0.14",
+      "tone": "warn"
+    },
+    {
+      "id": 10,
+      "time": "09:12",
+      "actor": "Система",
+      "action": "agent.update",
+      "desc": "PC-LAB-07 обновлён до 1.4.2",
+      "ip": "10.10.1.21",
+      "tone": "warn"
+    },
+    {
+      "id": 11,
+      "time": "08:58",
+      "actor": "Ирина Петрова",
+      "action": "auth.login",
+      "desc": "Вход в панель",
+      "ip": "10.10.0.44",
+      "tone": "info"
+    },
+    {
+      "id": 12,
+      "time": "08:40",
+      "actor": "Система",
+      "action": "backup.done",
+      "desc": "Резервная копия БД · 218 МБ",
+      "ip": "10.10.2.11",
+      "tone": "ok"
+    },
+    {
+      "id": 13,
+      "time": "08:15",
+      "actor": "Александр Носов",
+      "action": "auth.login",
+      "desc": "Вход в панель",
+      "ip": "10.10.0.14",
+      "tone": "info"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Вход · LabPulse</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234F7BFF'/%3E%3Cpath d='M6 17h4l2.5-6 3.5 11 2.5-6h7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/css/theme.css" />
+<link rel="stylesheet" href="assets/css/components.css" />
+<link rel="stylesheet" href="assets/css/charts.css" />
+<link rel="stylesheet" href="assets/css/pages.css" />
+<link rel="stylesheet" href="assets/css/auth.css" />
+</head>
+<body>
+<div class="auth">
+  <section class="auth-visual">
+    <div class="brand">
+      <div class="brand-mark"><span data-ico="pulse"></span></div>
+      <div class="brand-text">
+        <span class="brand-name">LabPulse</span>
+        <span class="brand-sub">Monitoring</span>
+      </div>
+    </div>
+
+    <div class="auth-hero">
+      <h1>Вся лаборатория<br /><em>на одном экране</em></h1>
+      <p>Агенты на каждом компьютере передают нагрузку, состояние дисков и сеть. Панель собирает это в живую картину парка и предупреждает до того, как что-то сломается.</p>
+
+      <div class="auth-feats">
+        <div class="auth-feat">
+          <span class="af-ico"><span data-ico="activity"></span></span>
+          Обновление метрик каждые 5 секунд, без перезагрузки страницы
+        </div>
+        <div class="auth-feat">
+          <span class="af-ico"><span data-ico="alert"></span></span>
+          Статусы Online · Warning · Offline со звуком и toast-уведомлениями
+        </div>
+        <div class="auth-feat">
+          <span class="af-ico"><span data-ico="shieldCheck"></span></span>
+          Роли и права доступа, журнал аудита действий администраторов
+        </div>
+      </div>
+
+      <div class="auth-chart">
+        <div class="auth-chart-hd">
+          <span class="pulse-dot" style="color:#3BD68B"></span>
+          Средняя нагрузка · <b>24 ПК</b>
+          <span class="chip ok" style="margin-left:auto;height:20px;font-size:10.5px"><span class="dot"></span>Live</span>
+        </div>
+        <div class="chart" id="authChart"></div>
+        <div style="display:flex;gap:16px;font-size:10.5px;color:var(--txt-4);padding:4px 2px 8px" class="mono">
+          <span>CPU 38%</span><span>RAM 44%</span><span>UPTIME 99.98%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-foot">
+      <span>© 2026 LabPulse</span>
+      <span>v1.4.2</span>
+      <span style="margin-left:auto">Лаборатория ВТ · корпус B</span>
+    </div>
+  </section>
+
+  <section class="auth-form-wrap">
+    <div class="auth-form">
+      <div class="auth-logo">
+        <div class="brand-mark"><span data-ico="pulse"></span></div>
+        <div class="brand-text">
+          <span class="brand-name">LabPulse</span>
+          <span class="brand-sub">Monitoring</span>
+        </div>
+      </div>
+
+      <h2>Вход в систему</h2>
+      <p class="sub">Панель администратора лаборатории. Используйте рабочую учётную запись.</p>
+
+      <form id="loginForm" novalidate>
+        <div class="auth-error" id="authErr">
+          <span data-ico="alert"></span><span id="authErrTxt"></span>
+        </div>
+
+        <div class="field" id="fEmail">
+          <label class="field-label" for="email">Рабочая почта</label>
+          <input class="input" id="email" type="email" placeholder="admin@lab.local" autocomplete="username" />
+          <div class="err-msg" id="eEmail"><span data-ico="alert"></span><span></span></div>
+        </div>
+
+        <div class="field" id="fPass" style="margin-top:14px">
+          <label class="field-label" for="pass">Пароль</label>
+          <div class="pw-wrap">
+            <input class="input" id="pass" type="password" placeholder="••••••••" autocomplete="current-password" />
+            <button class="pw-toggle" type="button" id="pwToggle" aria-label="Показать пароль"><span data-ico="eye"></span></button>
+          </div>
+          <div class="err-msg" id="ePass"><span data-ico="alert"></span><span></span></div>
+        </div>
+
+        <div class="row-between">
+          <label class="checkbox">
+            <input type="checkbox" id="remember" checked />
+            <span class="box"><span data-ico="check"></span></span>
+            Запомнить меня
+          </label>
+          <a class="link" href="#" id="forgot">Забыли пароль?</a>
+        </div>
+
+        <button class="btn primary block auth-submit" type="submit" id="submitBtn">Войти в панель</button>
+      </form>
+
+      <div class="auth-div">демо-доступ</div>
+      <button class="btn ghost block" type="button" id="demoFill">Заполнить демо-данные</button>
+      <div class="demo-hint">
+        <span data-ico="key"></span>
+        <span>admin@lab.local · <b>labpulse</b></span>
+      </div>
+      <a class="btn ghost block" href="index.html?demo=1" style="margin-top:8px">
+        <span data-ico="external"></span> Посмотреть без входа
+      </a>
+
+      <div class="auth-switch">Нет аккаунта? <a href="register.html">Создать аккаунт</a></div>
+      <div class="auth-legal">Прототип интерфейса. Данные демонстрационные, аутентификация хранится локально в браузере.</div>
+    </div>
+  </section>
+</div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/auth.js"></script>
+<script>
+(function () {
+  "use strict";
+  document.querySelectorAll("[data-ico]").forEach(function (n) {
+    n.innerHTML = LP.icon(n.dataset.ico);
+  });
+
+  const form = document.getElementById("loginForm");
+  const email = document.getElementById("email");
+  const pass = document.getElementById("pass");
+  const remember = document.getElementById("remember");
+  const errBox = document.getElementById("authErr");
+  const errTxt = document.getElementById("authErrTxt");
+  const submitBtn = document.getElementById("submitBtn");
+  const fEmail = document.getElementById("fEmail");
+  const fPass = document.getElementById("fPass");
+
+  function clearErrors() {
+    [fEmail, fPass].forEach(function (f) { f.classList.remove("invalid"); });
+    document.querySelectorAll(".err-msg").forEach(function (e) { e.classList.remove("show"); });
+    errBox.classList.remove("show");
+  }
+  function fieldError(field, node, msg) {
+    field.classList.add("invalid");
+    node.querySelector("span:last-child").textContent = msg;
+    node.classList.add("show");
+  }
+  function banner(msg) {
+    errTxt.textContent = msg;
+    errBox.classList.add("show");
+  }
+
+  // eye toggle
+  const pwToggle = document.getElementById("pwToggle");
+  pwToggle.addEventListener("click", function () {
+    const shown = pass.type === "text";
+    pass.type = shown ? "password" : "text";
+    pwToggle.innerHTML = LP.icon(shown ? "eye" : "lock");
+    pwToggle.setAttribute("aria-label", shown ? "Показать пароль" : "Скрыть пароль");
+    pass.focus();
+  });
+
+  document.getElementById("demoFill").addEventListener("click", function () {
+    email.value = "admin@lab.local";
+    pass.value = "labpulse";
+    clearErrors();
+    submitBtn.focus();
+  });
+
+  document.getElementById("forgot").addEventListener("click", function (e) {
+    e.preventDefault();
+    clearErrors();
+    banner("Восстановление пароля в прототипе отключено. Используйте демо-доступ или зарегистрируйте новый аккаунт.");
+  });
+
+  [email, pass].forEach(function (inp) {
+    inp.addEventListener("input", function () {
+      clearErrors();
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Войти в панель";
+    });
+  });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    clearErrors();
+    let ok = true;
+
+    const em = email.value.trim();
+    if (!em) {
+      fieldError(fEmail, document.getElementById("eEmail"), "Введите рабочую почту");
+      ok = false;
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) {
+      fieldError(fEmail, document.getElementById("eEmail"), "Похоже, в адресе опечатка");
+      ok = false;
+    }
+    if (!pass.value) {
+      fieldError(fPass, document.getElementById("ePass"), "Введите пароль");
+      ok = false;
+    }
+    if (!ok) return;
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Проверяем…";
+
+    setTimeout(function () {
+      const res = LP.Auth.login(em, pass.value, remember.checked);
+      if (!res.ok) {
+        if (res.field === "email") {
+          fieldError(fEmail, document.getElementById("eEmail"), res.message);
+        } else {
+          fieldError(fPass, document.getElementById("ePass"), res.message);
+        }
+        banner("Не удалось войти: " + res.message.toLowerCase() + ".");
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Войти в панель";
+        return;
+      }
+      submitBtn.textContent = "Готово, открываем…";
+      location.replace(LP.Auth.redirectTarget());
+    }, 420);
+  });
+
+  // small decorative chart
+  LP.Charts.area(document.getElementById("authChart"), {
+    labels: [],
+    series: [
+      { name: "CPU", data: [32, 35, 30, 41, 38, 46, 52, 44, 49, 41, 38, 43, 50, 47, 42, 45, 39, 44, 48, 41, 37, 42, 46, 39], color: "#5B8CFF", areaOpacity: 0.34 },
+      { name: "RAM", data: [40, 42, 41, 44, 43, 46, 48, 45, 47, 44, 43, 45, 47, 46, 44, 45, 43, 45, 46, 44, 42, 44, 45, 43], color: "#A78BFA", areaOpacity: 0.2 },
+    ],
+    height: 96,
+    yMax: 60,
+    yTicks: 2,
+    xLabels: false,
+    yLabels: false,
+    padLeft: 6,
+    padRight: 6,
+  });
+})();
+</script>
+</body>
+</html>
+
+

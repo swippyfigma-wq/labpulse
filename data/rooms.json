@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-25T15:36:35.351Z",
+    "count": 5
+  },
+  "items": [
+    {
+      "room": "Каб. 101",
+      "total": 6,
+      "online": 6,
+      "warn": 1,
+      "off": 0,
+      "avgCpu": 29,
+      "avgRam": 39
+    },
+    {
+      "room": "Каб. 102",
+      "total": 6,
+      "online": 5,
+      "warn": 1,
+      "off": 1,
+      "avgCpu": 19,
+      "avgRam": 36
+    },
+    {
+      "room": "Каб. 103",
+      "total": 6,
+      "online": 6,
+      "warn": 1,
+      "off": 0,
+      "avgCpu": 25,
+      "avgRam": 44
+    },
+    {
+      "room": "Каб. 104",
+      "total": 4,
+      "online": 3,
+      "warn": 1,
+      "off": 1,
+      "avgCpu": 44,
+      "avgRam": 39
+    },
+    {
+      "room": "Серверная",
+      "total": 2,
+      "online": 2,
+      "warn": 0,
+      "off": 0,
+      "avgCpu": 37,
+      "avgRam": 36
+    }
+  ]
+}

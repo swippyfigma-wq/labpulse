@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-25T15:36:35.351Z",
+    "note": "Значения по умолчанию из прототипа (вкладка «Настройки»)."
+  },
+  "cpu": 85,
+  "ram": 80,
+  "disk": 90,
+  "offlineSeconds": 60,
+  "agentIntervalSeconds": 5,
+  "historyRetentionDays": 90
+}

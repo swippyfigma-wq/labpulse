@@ -1,0 +1,129 @@
+/* ==========================================================================
+   LabPulse — chart skin
+   ========================================================================== */
+
+.chart svg text {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  user-select: none;
+}
+
+.area-line {
+  /* deliberately static: charts must stay legible even when CSS animations
+     are paused (screenshots, reduced motion, background tabs) */
+  stroke-dasharray: none;
+}
+
+.area-fill {
+  animation: areaFade 0.6s ease both;
+}
+@keyframes areaFade {
+  from {
+    opacity: 0.25;
+  }
+}
+
+.gauge-cell .chart {
+  width: auto;
+  display: flex;
+  justify-content: center;
+}
+.gauge-cell .chart svg {
+  width: auto;
+}
+
+@keyframes donutIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ------------------------------------------------------------ horizontal bars */
+.hb-row {
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr) 46px;
+  align-items: center;
+  gap: 11px;
+  padding: 7.5px 0;
+  font-size: 12px;
+  transition: opacity 0.15s var(--ease);
+}
+.hb-row + .hb-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.035);
+}
+.hb-row:hover {
+  opacity: 0.82;
+}
+.hb-name {
+  color: #BCC5D2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--mono);
+  font-size: 11.3px;
+  letter-spacing: -0.02em;
+}
+.hb-track {
+  height: 6px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+.hb-fill {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.hb-val {
+  text-align: right;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  color: #C6CFDC;
+}
+
+/* ------------------------------------------------------------ network tiles */
+.net-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border-top: 1px solid var(--line);
+}
+.net-tile {
+  background: #0D1014;
+  padding: 12px 18px;
+}
+.net-tile .nt-l {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--txt-3);
+  margin-bottom: 3px;
+}
+.net-tile .nt-l svg {
+  width: 12px;
+  height: 12px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+}
+.net-tile .nt-v {
+  font-family: var(--mono);
+  font-size: 15px;
+  font-weight: 500;
+  color: #E9EEF6;
+  font-variant-numeric: tabular-nums;
+}
+.net-tile .nt-v em {
+  font-style: normal;
+  font-size: 10.5px;
+  color: var(--txt-3);
+  margin-left: 3px;
+}

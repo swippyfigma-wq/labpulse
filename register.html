@@ -1,0 +1,291 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Регистрация · LabPulse</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234F7BFF'/%3E%3Cpath d='M6 17h4l2.5-6 3.5 11 2.5-6h7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/css/theme.css" />
+<link rel="stylesheet" href="assets/css/components.css" />
+<link rel="stylesheet" href="assets/css/charts.css" />
+<link rel="stylesheet" href="assets/css/pages.css" />
+<link rel="stylesheet" href="assets/css/auth.css" />
+</head>
+<body>
+<div class="auth">
+  <section class="auth-visual">
+    <div class="brand">
+      <div class="brand-mark"><span data-ico="pulse"></span></div>
+      <div class="brand-text">
+        <span class="brand-name">LabPulse</span>
+        <span class="brand-sub">Monitoring</span>
+      </div>
+    </div>
+
+    <div class="auth-hero">
+      <h1>Подключите лабораторию<br /><em>за пару минут</em></h1>
+      <p>Создайте учётную запись администратора, установите агент на компьютеры — и панель начнёт собирать метрики автоматически. Первые 24 устройства подключаются без настройки.</p>
+
+      <div class="auth-feats">
+        <div class="auth-feat">
+          <span class="af-ico"><span data-ico="monitor"></span></span>
+          Агент для Windows 10/11 и Linux, автозапуск как служба
+        </div>
+        <div class="auth-feat">
+          <span class="af-ico"><span data-ico="zap"></span></span>
+          Автоопределение имени ПК, IP, MAC и характеристик
+        </div>
+        <div class="auth-feat">
+          <span class="af-ico"><span data-ico="users"></span></span>
+          Роли администратора, модератора и наблюдателя
+        </div>
+      </div>
+
+      <div class="auth-chart">
+        <div class="auth-chart-hd">
+          <span class="pulse-dot" style="color:#3BD68B"></span>
+          Знакомство с панелью · <b>3 шага</b>
+          <span class="chip info" style="margin-left:auto;height:20px;font-size:10.5px">Demo</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:9px;padding:6px 2px 10px">
+          <div class="auth-feat" style="font-size:12px">
+            <span class="af-ico" style="color:#63E0A6">1</span> Регистрация и вход в панель
+          </div>
+          <div class="auth-feat" style="font-size:12px">
+            <span class="af-ico">2</span> Подключение агентов на компьютерах
+          </div>
+          <div class="auth-feat" style="font-size:12px">
+            <span class="af-ico">3</span> Настройка порогов и уведомлений
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-foot">
+      <span>© 2026 LabPulse</span>
+      <span>v1.4.2</span>
+      <span style="margin-left:auto">Лаборатория ВТ · корпус B</span>
+    </div>
+  </section>
+
+  <section class="auth-form-wrap">
+    <div class="auth-form">
+      <div class="auth-logo">
+        <div class="brand-mark"><span data-ico="pulse"></span></div>
+        <div class="brand-text">
+          <span class="brand-name">LabPulse</span>
+          <span class="brand-sub">Monitoring</span>
+        </div>
+      </div>
+
+      <h2>Создать аккаунт</h2>
+      <p class="sub">Доступ к панели мониторинга. После регистрации вы попадёте на дашборд.</p>
+
+      <form id="regForm" novalidate>
+        <div class="auth-error" id="regErr">
+          <span data-ico="alert"></span><span id="regErrTxt"></span>
+        </div>
+
+        <div class="field" id="fName">
+          <label class="field-label" for="name">Имя и фамилия</label>
+          <input class="input" id="name" type="text" placeholder="Александр Носов" autocomplete="name" />
+          <div class="err-msg" id="eName"><span data-ico="alert"></span><span></span></div>
+        </div>
+
+        <div class="field" style="margin-top:14px" id="fEmail">
+          <label class="field-label" for="email">Рабочая почта</label>
+          <input class="input" id="email" type="email" placeholder="a.nosov@lab.local" autocomplete="username" />
+          <div class="err-msg" id="eEmail"><span data-ico="alert"></span><span></span></div>
+        </div>
+
+        <div class="field" style="margin-top:14px" id="fPass">
+          <label class="field-label" for="pass">Пароль</label>
+          <div class="pw-wrap">
+            <input class="input" id="pass" type="password" placeholder="Минимум 8 символов" autocomplete="new-password" />
+            <button class="pw-toggle" type="button" id="pwToggle" aria-label="Показать пароль"><span data-ico="eye"></span></button>
+          </div>
+          <div class="pw-strength">
+            <div class="pw-bars" id="pwBars"><i></i><i></i><i></i><i></i></div>
+            <div class="pw-lbl" id="pwLbl">Пароль должен содержать заглавную букву и цифру</div>
+          </div>
+          <div class="err-msg" id="ePass"><span data-ico="alert"></span><span></span></div>
+        </div>
+
+        <div class="field" style="margin-top:14px" id="fPass2">
+          <label class="field-label" for="pass2">Повторите пароль</label>
+          <input class="input" id="pass2" type="password" placeholder="••••••••" autocomplete="new-password" />
+          <div class="err-msg" id="ePass2"><span data-ico="alert"></span><span></span></div>
+        </div>
+
+        <div class="field" style="margin-top:14px">
+          <label class="field-label" for="role">Роль в системе</label>
+          <select class="select" id="role">
+            <option value="Администратор">Администратор — полный доступ</option>
+            <option value="Модератор">Модератор — события и пороги</option>
+            <option value="Наблюдатель">Наблюдатель — только просмотр</option>
+          </select>
+          <span class="field-hint">В демо-режиме роль можно изменить позже в настройках.</span>
+        </div>
+
+        <div style="margin:18px 0 6px">
+          <label class="checkbox" id="termsLabel" style="align-items:flex-start;gap:8px;font-size:11.8px;line-height:1.45;color:var(--txt-3)">
+            <input type="checkbox" id="terms" />
+            <span class="box" style="margin-top:1px"><span data-ico="check"></span></span>
+            <span>Согласен с правилами использования панели и обработкой технических данных устройств.</span>
+          </label>
+          <div class="err-msg" id="eTerms"><span data-ico="alert"></span><span></span></div>
+        </div>
+
+        <button class="btn primary block auth-submit" type="submit" id="submitBtn">Создать аккаунт</button>
+      </form>
+
+      <div class="auth-switch">Уже есть аккаунт? <a href="login.html">Войти</a></div>
+      <div class="auth-legal">Прототип интерфейса. Аккаунт сохраняется локально в браузере и не отправляется на сервер.</div>
+    </div>
+  </section>
+</div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/auth.js"></script>
+<script>
+(function () {
+  "use strict";
+  document.querySelectorAll("[data-ico]").forEach(function (n) {
+    n.innerHTML = LP.icon(n.dataset.ico);
+  });
+
+  const form = document.getElementById("regForm");
+  const name = document.getElementById("name");
+  const email = document.getElementById("email");
+  const pass = document.getElementById("pass");
+  const pass2 = document.getElementById("pass2");
+  const role = document.getElementById("role");
+  const terms = document.getElementById("terms");
+  const submitBtn = document.getElementById("submitBtn");
+  const errBox = document.getElementById("regErr");
+  const errTxt = document.getElementById("regErrTxt");
+  const bars = document.querySelectorAll("#pwBars i");
+  const pwLbl = document.getElementById("pwLbl");
+
+  const fields = {
+    name: document.getElementById("fName"),
+    email: document.getElementById("fEmail"),
+    pass: document.getElementById("fPass"),
+    pass2: document.getElementById("fPass2"),
+  };
+
+  function clearErrors() {
+    Object.keys(fields).forEach(function (k) { fields[k].classList.remove("invalid"); });
+    document.querySelectorAll(".err-msg").forEach(function (e) { e.classList.remove("show"); });
+    errBox.classList.remove("show");
+  }
+  function fieldError(key, msgId, msg) {
+    fields[key].classList.add("invalid");
+    const n = document.getElementById(msgId);
+    n.querySelector("span:last-child").textContent = msg;
+    n.classList.add("show");
+  }
+  function banner(msg) {
+    errTxt.textContent = msg;
+    errBox.classList.add("show");
+  }
+
+  const labels = ["Слабый пароль", "Средний пароль", "Хороший пароль", "Надёжный пароль"];
+  const tone = ["bad", "bad", "warn", "ok"];
+  function paintStrength() {
+    const v = pass.value;
+    const s = LP.Auth.strength(v);
+    bars.forEach(function (b, i) {
+      b.className = i < s ? "on " + tone[Math.max(0, s - 1)] : "";
+    });
+    if (!v) {
+      pwLbl.innerHTML = "Пароль должен содержать заглавную букву и цифру";
+      pwLbl.style.color = "";
+    } else {
+      pwLbl.innerHTML = "<b>" + labels[Math.max(0, s - 1)] + "</b> · " + v.length + " символов";
+      pwLbl.style.color = s >= 3 ? "#63E0A6" : s === 2 ? "#FFC868" : "#FF9199";
+    }
+  }
+  pass.addEventListener("input", function () {
+    paintStrength();
+    clearErrors();
+  });
+
+  const pwToggle = document.getElementById("pwToggle");
+  pwToggle.addEventListener("click", function () {
+    const shown = pass.type === "text";
+    pass.type = shown ? "password" : "text";
+    pwToggle.innerHTML = LP.icon(shown ? "eye" : "lock");
+    pass.focus();
+  });
+
+  [name, email, pass2, role].forEach(function (inp) {
+    inp.addEventListener("input", clearErrors);
+    inp.addEventListener("change", clearErrors);
+  });
+  terms.addEventListener("change", clearErrors);
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    clearErrors();
+    let ok = true;
+
+    if (name.value.trim().length < 3) {
+      fieldError("name", "eName", "Укажите имя и фамилию (минимум 3 символа)");
+      ok = false;
+    }
+    const em = email.value.trim();
+    if (!em) {
+      fieldError("email", "eEmail", "Введите рабочую почту");
+      ok = false;
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) {
+      fieldError("email", "eEmail", "Похоже, в адресе опечатка");
+      ok = false;
+    }
+    if (pass.value.length < 8) {
+      fieldError("pass", "ePass", "Пароль должен быть не короче 8 символов");
+      ok = false;
+    } else if (LP.Auth.strength(pass.value) < 2) {
+      fieldError("pass", "ePass", "Добавьте заглавную букву или цифру");
+      ok = false;
+    }
+    if (pass2.value !== pass.value) {
+      fieldError("pass2", "ePass2", "Пароли не совпадают");
+      ok = false;
+    }
+    if (!terms.checked) {
+      const n = document.getElementById("eTerms");
+      n.querySelector("span:last-child").textContent = "Подтвердите согласие с правилами";
+      n.classList.add("show");
+      ok = false;
+    }
+    if (!ok) {
+      banner("Проверьте выделенные поля и попробуйте снова.");
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Создаём аккаунт…";
+    setTimeout(function () {
+      const res = LP.Auth.register({
+        name: name.value,
+        email: em,
+        password: pass.value,
+        role: role.value,
+      });
+      if (!res.ok) {
+        fieldError("email", "eEmail", res.message);
+        banner(res.message + ". Попробуйте войти или используйте другой адрес.");
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Создать аккаунт";
+        return;
+      }
+      submitBtn.textContent = "Готово, открываем панель…";
+      location.replace(LP.Auth.redirectTarget());
+    }, 520);
+  });
+})();
+</script>
+</body>
+</html>
+

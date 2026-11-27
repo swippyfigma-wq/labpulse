@@ -1,0 +1,27 @@
+# Netlify: статический сайт без сборки.
+# Достаточно перетащить папку на app.netlify.com/drop,
+# либо подключить репозиторий — настройки ниже.
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[redirects]]
+  from = "/"
+  to = "/login.html"
+  status = 200

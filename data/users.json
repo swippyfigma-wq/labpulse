@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-25T15:36:35.351Z",
+    "source": "labpulse/assets/js/data.js",
+    "note": "Синтетические демо-данные прототипа. Даты — ISO 8601.",
+    "count": 6
+  },
+  "items": [
+    {
+      "id": "U-01",
+      "name": "Александр Носов",
+      "initials": "АН",
+      "email": "a.nosov@lab.local",
+      "role": "Администратор",
+      "tone": "",
+      "status": "active",
+      "lastActive": "сейчас",
+      "created": "12.09.2025"
+    },
+    {
+      "id": "U-02",
+      "name": "Мария Соколова",
+      "initials": "МС",
+      "email": "m.sokolova@lab.local",
+      "role": "Администратор",
+      "tone": "pink",
+      "status": "active",
+      "lastActive": "18 мин назад",
+      "created": "04.10.2025"
+    },
+    {
+      "id": "U-03",
+      "name": "Дмитрий Кузнецов",
+      "initials": "ДК",
+      "email": "d.kuznetsov@lab.local",
+      "role": "Модератор",
+      "tone": "green",
+      "status": "active",
+      "lastActive": "1 ч назад",
+      "created": "21.10.2025"
+    },
+    {
+      "id": "U-04",
+      "name": "Ирина Петрова",
+      "initials": "ИП",
+      "email": "i.petrova@lab.local",
+      "role": "Модератор",
+      "tone": "amber",
+      "status": "active",
+      "lastActive": "3 ч назад",
+      "created": "02.11.2025"
+    },
+    {
+      "id": "U-05",
+      "name": "Сергей Лебедев",
+      "initials": "СЛ",
+      "email": "s.lebedev@lab.local",
+      "role": "Наблюдатель",
+      "tone": "slate",
+      "status": "idle",
+      "lastActive": "2 дня назад",
+      "created": "09.11.2025"
+    },
+    {
+      "id": "U-06",
+      "name": "Ольга Зайцева",
+      "initials": "ОЗ",
+      "email": "o.zaytseva@lab.local",
+      "role": "Наблюдатель",
+      "tone": "slate",
+      "status": "invited",
+      "lastActive": "приглашение отправлено",
+      "created": "24.11.2026"
+    }
+  ]
+}

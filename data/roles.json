@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-25T15:36:35.351Z",
+    "source": "labpulse/assets/js/data.js",
+    "note": "Синтетические демо-данные прототипа. Даты — ISO 8601.",
+    "count": 3
+  },
+  "items": [
+    {
+      "key": "admin",
+      "name": "Администратор",
+      "tone": "info",
+      "desc": "Полный доступ к системе, настройкам, пользователям и экспорту отчётов.",
+      "users": 2,
+      "perms": [
+        "view",
+        "events",
+        "thresholds",
+        "users",
+        "roles",
+        "export",
+        "commands",
+        "audit"
+      ]
+    },
+    {
+      "key": "moderator",
+      "name": "Модератор",
+      "tone": "violet",
+      "desc": "Дежурный по лаборатории: следит за событиями и реагирует на предупреждения.",
+      "users": 2,
+      "perms": [
+        "view",
+        "events",
+        "thresholds",
+        "export"
+      ]
+    },
+    {
+      "key": "viewer",
+      "name": "Наблюдатель",
+      "tone": "plain",
+      "desc": "Режим только для чтения. Без доступа к настройкам и выгрузкам.",
+      "users": 2,
+      "perms": [
+        "view",
+        "events"
+      ]
+    }
+  ]
+}
